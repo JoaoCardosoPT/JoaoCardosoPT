@@ -12,7 +12,7 @@ These days I build web APIs and React apps, and write C at 42 Porto.
 
 ### JFORGE
 
-I started **JFORGE**, a free, open-source platform for building automated workflows. The first integration sends messages to Discord channels through an API.
+I started **JFORGE**, a free, open-source platform for building automated workflows
 
 `TypeScript` · `Node.js` · `Fastify` · `PostgreSQL`
 
